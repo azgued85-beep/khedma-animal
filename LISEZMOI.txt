@@ -1,0 +1,5 @@
+Photos du site (vos photos, recadrées en carré et optimisées) :
+max, luna, buddy, charlie, oliver, rocky, bella, mia, rio, neige, simba (.jpg)
+accueil.jpg = collage de Max et Luna pour la bannière de la page d'accueil.
+Pour changer une photo, remplacez le fichier en gardant le même nom.
+Si une photo est absente, un emoji s'affiche à la place.
