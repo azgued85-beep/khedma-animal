@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animaux à adopter – PetConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete"><div class="conteneur">
+    <a class="logo" href="index.html"><img class="logo-image" src="images/logo.png" width="128" height="72" alt="PetConnect – Ensemble pour une adoption responsable"></a>
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="animaux.html" class="actif">Animaux</a>
+      <a href="adoption.html">Adoption</a>
+      <a href="favoris.html">Favoris</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="bouton" href="animaux.html">Trouver un compagnon</a>
+  </div></header>
+  <main class="conteneur section">
+    <h1 class="titre-section">Rencontrez votre nouveau meilleur ami</h1>
+    <p>Découvrez nos adorables animaux qui attendent une famille pour la vie.</p>
+    <p id="compteur"></p>
+
+    <div class="filtres">
+      <div><label for="recherche">Recherche</label><input type="text" id="recherche" placeholder="Rechercher par nom…"></div>
+      <div><label for="filtre-espece">Espèce</label>
+        <select id="filtre-espece"><option value="Tous">Toutes</option><option value="Chien">Chiens</option><option value="Chat">Chats</option><option value="Autre">Autres animaux</option></select></div>
+      <div><label for="filtre-age">Âge</label>
+        <select id="filtre-age"><option value="Tous">Tous les âges</option><option value="Jeune">Jeune</option><option value="Adulte">Adulte</option><option value="Senior">Senior</option></select></div>
+      <div><label for="filtre-taille">Taille</label>
+        <select id="filtre-taille"><option value="Tous">Toutes</option><option value="Petite">Petite</option><option value="Moyenne">Moyenne</option><option value="Grande">Grande</option></select></div>
+      <div><label for="filtre-statut">Disponibilité</label>
+        <select id="filtre-statut"><option value="Disponible">Disponible</option><option value="Adopté">Adopté</option><option value="Tous">Tous</option></select></div>
+      <div><label for="tri">Trier par</label>
+        <select id="tri"><option value="jeune">Âge : du plus jeune</option><option value="age">Âge : du plus âgé</option><option value="nom">Nom : A à Z</option></select></div>
+      <button class="bouton" id="effacer" type="button">Effacer les filtres</button>
+    </div>
+
+    <div class="grille-cartes" id="liste-animaux"></div>
+    <div class="pagination" id="pagination"></div>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <a class="logo" href="index.html"><img class="logo-image logo-pied" src="images/logo.png" width="160" height="90" alt="PetConnect – Ensemble pour une adoption responsable"></a>
+          <p>Trouvez votre nouveau meilleur ami et offrez une seconde chance à un animal.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <a href="index.html">Accueil</a>
+          <a href="animaux.html">Animaux</a>
+          <a href="adoption.html">Adoption</a>
+          <a href="favoris.html">Favoris</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Informations</h4>
+          <a href="contact.html">À propos</a>
+          <a href="contact.html">Questions fréquentes</a>
+          <a href="contact.html">Politique de confidentialité</a>
+          <a href="contact.html">Conditions d'utilisation</a>
+        </div>
+        <div>
+          <h4>Coordonnées</h4>
+          <p>✉️ contact@petconnect.com</p>
+          <p>📞 +216 12 345 678</p>
+          <p>📍 123 avenue PetConnect, Sousse, Tunisie 4000</p>
+        </div>
+      </div>
+      <p class="copyright">© <span id="annee">2026</span> PetConnect. Tous droits réservés.</p>
+    </div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="commun.js"></script>
+  <script src="animaux.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact et FAQ – PetConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete"><div class="conteneur">
+    <a class="logo" href="index.html"><img class="logo-image" src="images/logo.png" width="128" height="72" alt="PetConnect – Ensemble pour une adoption responsable"></a>
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="animaux.html">Animaux</a>
+      <a href="adoption.html">Adoption</a>
+      <a href="favoris.html">Favoris</a>
+      <a href="contact.html" class="actif">Contact</a>
+    </nav>
+    <a class="bouton" href="animaux.html">Trouver un compagnon</a>
+  </div></header>
+  <main class="conteneur section">
+    <h1 class="titre-section centre">Questions fréquentes</h1>
+    <div style="max-width:800px;margin:0 auto 50px auto">
+      <button class="faq-question" type="button">Comment se déroule l'adoption ? <span>▼</span></button>
+      <div class="faq-reponse">Notre processus vise à trouver la meilleure association entre vous et l'animal. Il comprend une demande, une rencontre et une visite à domicile.</div>
+
+      <button class="faq-question" type="button">L'adoption est-elle payante ? <span>▼</span></button>
+      <div class="faq-reponse">Oui, des frais d'adoption permettent de couvrir les frais vétérinaires, la stérilisation et les soins pendant son séjour.</div>
+
+      <button class="faq-question" type="button">Puis-je rendre visite à un animal avant de l'adopter ? <span>▼</span></button>
+      <div class="faq-reponse">Bien sûr ! Nous vous encourageons à passer du temps avec l'animal pour vous assurer que le courant passe.</div>
+
+      <button class="faq-question" type="button">Quels documents dois-je fournir ? <span>▼</span></button>
+      <div class="faq-reponse">Il vous faut une pièce d'identité valide, un justificatif de domicile et, si besoin, l'accord de votre propriétaire.</div>
+
+      <button class="faq-question" type="button">Puis-je adopter si j'habite en appartement ? <span>▼</span></button>
+      <div class="faq-reponse">Oui, de nombreux animaux s'épanouissent en appartement. Nous vous aiderons à trouver un compagnon adapté.</div>
+    </div>
+
+    <div class="contact-grille">
+      <div>
+        <h2 class="titre-section">Nous serions ravis de vous lire</h2>
+        <p>Vous avez une question ou vous souhaitez vous impliquer ? Écrivez-nous, nous vous répondrons dès que possible.</p>
+        <p><strong>Adresse de l'association :</strong><br>123 avenue PetConnect, Sousse, Tunisie 4000</p>
+        <p><strong>E-mail :</strong><br>contact@petconnect.com</p>
+        <p><strong>Téléphone :</strong><br>+216 12 345 678</p>
+      </div>
+      <div class="boite">
+        <form id="formulaire-contact" class="formulaire" novalidate>
+          <label for="nom">Nom et prénom</label>
+          <input type="text" id="nom" placeholder="ex. : Ali Ben Salah">
+          <p class="erreur" id="erreur-nom"></p>
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" placeholder="ex. : ali@exemple.com">
+          <p class="erreur" id="erreur-email"></p>
+          <label for="sujet">Sujet</label>
+          <input type="text" id="sujet" placeholder="ex. : Question sur l'adoption">
+          <p class="erreur" id="erreur-sujet"></p>
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Écrivez votre message ici…"></textarea>
+          <p class="erreur" id="erreur-message"></p>
+          <button class="bouton" type="submit" style="margin-top:12px">Envoyer le message</button>
+        </form>
+        <div id="message-contact"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <a class="logo" href="index.html"><img class="logo-image logo-pied" src="images/logo.png" width="160" height="90" alt="PetConnect – Ensemble pour une adoption responsable"></a>
+          <p>Trouvez votre nouveau meilleur ami et offrez une seconde chance à un animal.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <a href="index.html">Accueil</a>
+          <a href="animaux.html">Animaux</a>
+          <a href="adoption.html">Adoption</a>
+          <a href="favoris.html">Favoris</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Informations</h4>
+          <a href="contact.html">À propos</a>
+          <a href="contact.html">Questions fréquentes</a>
+          <a href="contact.html">Politique de confidentialité</a>
+          <a href="contact.html">Conditions d'utilisation</a>
+        </div>
+        <div>
+          <h4>Coordonnées</h4>
+          <p>✉️ contact@petconnect.com</p>
+          <p>📞 +216 12 345 678</p>
+          <p>📍 123 avenue PetConnect, Sousse, Tunisie 4000</p>
+        </div>
+      </div>
+      <p class="copyright">© <span id="annee">2026</span> PetConnect. Tous droits réservés.</p>
+    </div>
+  </footer>
+  <script src="commun.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

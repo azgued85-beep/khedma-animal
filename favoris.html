@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes favoris – PetConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete"><div class="conteneur">
+    <a class="logo" href="index.html"><img class="logo-image" src="images/logo.png" width="128" height="72" alt="PetConnect – Ensemble pour une adoption responsable"></a>
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="animaux.html">Animaux</a>
+      <a href="adoption.html">Adoption</a>
+      <a href="favoris.html" class="actif">Favoris</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="bouton" href="animaux.html">Trouver un compagnon</a>
+  </div></header>
+  <main class="conteneur section">
+    <h1 class="titre-section centre">Vos compagnons favoris</h1>
+    <p class="centre">Tous les adorables animaux que vous avez enregistrés, au même endroit.</p>
+    <div class="grille-cartes" id="liste-favoris"></div>
+
+    <div class="vide" id="favoris-vide" style="display:none">
+      <div class="grand-emoji">🐶❤️🐱</div>
+      <h2>Aucun favori pour le moment !</h2>
+      <p>Commencez à explorer pour trouver votre compagnon idéal.</p>
+      <a class="bouton" href="animaux.html">Explorer les animaux</a>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <a class="logo" href="index.html"><img class="logo-image logo-pied" src="images/logo.png" width="160" height="90" alt="PetConnect – Ensemble pour une adoption responsable"></a>
+          <p>Trouvez votre nouveau meilleur ami et offrez une seconde chance à un animal.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <a href="index.html">Accueil</a>
+          <a href="animaux.html">Animaux</a>
+          <a href="adoption.html">Adoption</a>
+          <a href="favoris.html">Favoris</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Informations</h4>
+          <a href="contact.html">À propos</a>
+          <a href="contact.html">Questions fréquentes</a>
+          <a href="contact.html">Politique de confidentialité</a>
+          <a href="contact.html">Conditions d'utilisation</a>
+        </div>
+        <div>
+          <h4>Coordonnées</h4>
+          <p>✉️ contact@petconnect.com</p>
+          <p>📞 +216 12 345 678</p>
+          <p>📍 123 avenue PetConnect, Sousse, Tunisie 4000</p>
+        </div>
+      </div>
+      <p class="copyright">© <span id="annee">2026</span> PetConnect. Tous droits réservés.</p>
+    </div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="commun.js"></script>
+  <script src="favoris.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demande d'adoption – PetConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete"><div class="conteneur">
+    <a class="logo" href="index.html"><img class="logo-image" src="images/logo.png" width="128" height="72" alt="PetConnect – Ensemble pour une adoption responsable"></a>
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="animaux.html">Animaux</a>
+      <a href="adoption.html" class="actif">Adoption</a>
+      <a href="favoris.html">Favoris</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="bouton" href="animaux.html">Trouver un compagnon</a>
+  </div></header>
+  <main class="conteneur section">
+    <h1>Commencez votre parcours d'adoption</h1>
+    <p>Quelques questions nous aident à trouver le meilleur compagnon pour vous.</p>
+
+    <div class="etapes">
+      <div class="etape"><span class="rond">1</span> Informations personnelles</div>
+      <div class="etape"><span class="rond">2</span> Cadre de vie</div>
+      <div class="etape"><span class="rond">3</span> Expérience et motivation</div>
+      <div class="etape"><span class="rond">4</span> Vérification</div>
+    </div>
+
+    <div class="boite">
+      <form id="formulaire-adoption" class="formulaire adoption-grille" novalidate>
+        <div>
+          <h2>Informations personnelles</h2>
+          <label for="nom">Nom et prénom</label>
+          <input type="text" id="nom" placeholder="ex. : Ali Ben Salah">
+          <p class="aide">Tels qu'ils apparaissent sur vos documents officiels.</p>
+          <p class="erreur" id="erreur-nom"></p>
+
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" placeholder="ex. : ali.bensalah@email.com">
+          <p class="aide">Nous vous enverrons les nouvelles de votre demande à cette adresse.</p>
+          <p class="erreur" id="erreur-email"></p>
+
+          <label for="tel">Numéro de téléphone</label>
+          <input type="tel" id="tel" placeholder="ex. : +216 12 345 678">
+          <p class="aide">Un numéro où nous pouvons vous joindre en journée.</p>
+          <p class="erreur" id="erreur-tel"></p>
+
+          <h2>Cadre de vie</h2>
+          <label for="logement">Type de logement</label>
+          <select id="logement">
+            <option value="">Choisir un type de logement</option>
+            <option value="Appartement">Appartement</option>
+            <option value="Maison">Maison</option>
+            <option value="Autre">Autre</option>
+          </select>
+          <p class="erreur" id="erreur-logement"></p>
+
+          <label>Avez-vous un jardin ?</label>
+          <div class="choix">
+            <label><input type="radio" name="jardin" value="Oui"> Oui</label>
+            <label><input type="radio" name="jardin" value="Non" checked> Non</label>
+          </div>
+
+          <label for="foyer">Membres du foyer</label>
+          <input type="text" id="foyer" placeholder="ex. : 2 adultes, 1 enfant">
+          <p class="aide">Indiquez les personnes qui vivent avec vous, avec leur âge.</p>
+          <p class="erreur" id="erreur-foyer"></p>
+        </div>
+
+        <div>
+          <h2>Expérience avec les animaux</h2>
+          <label>Avez-vous déjà eu un animal ?</label>
+          <div class="choix">
+            <label><input type="radio" name="deja" value="Oui" checked> Oui</label>
+            <label><input type="radio" name="deja" value="Non"> Non</label>
+          </div>
+
+          <label for="experience">Expérience précédente</label>
+          <textarea id="experience" placeholder="Décrivez brièvement vos expériences passées, les races et les soins apportés."></textarea>
+
+          <label for="prefere">Animal préféré</label>
+          <select id="prefere">
+            <option value="Chien">Chien</option>
+            <option value="Chat">Chat</option>
+            <option value="Petit animal">Petit animal</option>
+            <option value="Autre">Autre</option>
+          </select>
+
+          <label for="animal">Animal que vous souhaitez adopter</label>
+          <select id="animal"></select>
+          <p class="erreur" id="erreur-animal"></p>
+
+          <h2>Motivation</h2>
+          <label for="motivation">Pourquoi souhaitez-vous adopter cet animal ?</label>
+          <textarea id="motivation" placeholder="Expliquez vos raisons et pourquoi c'est le bon moment pour vous."></textarea>
+          <p class="aide">Aidez-nous à comprendre votre envie d'offrir un foyer chaleureux.</p>
+          <p class="erreur" id="erreur-motivation"></p>
+
+          <div class="case">
+            <label><input type="checkbox" id="engagement"> J'accepte les engagements d'une adoption responsable.</label>
+            <p class="erreur" id="erreur-engagement"></p>
+          </div>
+
+          <div class="boutons-ligne">
+            <button class="bouton bouton-contour" type="button" id="retour">Retour</button>
+            <button class="bouton" type="submit">Réviser ma demande</button>
+          </div>
+        </div>
+
+        <aside class="carte" id="carte-animal" style="padding:15px"></aside>
+      </form>
+
+      <div id="zone-recap" class="formulaire" style="display:none"></div>
+    </div>
+    <div id="zone-succes"></div>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <a class="logo" href="index.html"><img class="logo-image logo-pied" src="images/logo.png" width="160" height="90" alt="PetConnect – Ensemble pour une adoption responsable"></a>
+          <p>Trouvez votre nouveau meilleur ami et offrez une seconde chance à un animal.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <a href="index.html">Accueil</a>
+          <a href="animaux.html">Animaux</a>
+          <a href="adoption.html">Adoption</a>
+          <a href="favoris.html">Favoris</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Informations</h4>
+          <a href="contact.html">À propos</a>
+          <a href="contact.html">Questions fréquentes</a>
+          <a href="contact.html">Politique de confidentialité</a>
+          <a href="contact.html">Conditions d'utilisation</a>
+        </div>
+        <div>
+          <h4>Coordonnées</h4>
+          <p>✉️ contact@petconnect.com</p>
+          <p>📞 +216 12 345 678</p>
+          <p>📍 123 avenue PetConnect, Sousse, Tunisie 4000</p>
+        </div>
+      </div>
+      <p class="copyright">© <span id="annee">2026</span> PetConnect. Tous droits réservés.</p>
+    </div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="commun.js"></script>
+  <script src="adoption.js"></script>
+</body>
+</html>
